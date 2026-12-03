@@ -1,5 +1,7 @@
 # TrafficVision Web Application
 
+> This is the original line-counting prototype. For the expanded pipeline with calibration, congestion analysis, and incident flags, see [TrafficVision](https://github.com/vinay-2006/trafficVision).
+
 A Streamlit interface for uploading traffic videos and generating vehicle crossing reports using Ultralytics YOLO and ByteTrack.
 
 ## Features
